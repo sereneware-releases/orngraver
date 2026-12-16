@@ -1,0 +1,10 @@
+# Rust build products
+/target/
+
+# Local verification captures and run logs
+/shots/
+/app/
+*.log
+
+# Platform noise
+.DS_Store

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "two pi",
+      "group": "constants",
+      "value": 6.283185307179586,
+      "unit": "radians"
+    },
+    {
+      "name": "comparison tolerance",
+      "group": "constants",
+      "value": 1e-10,
+      "unit": "units"
+    },
+    {
+      "name": "percentage scale",
+      "group": "constants",
+      "value": 0.01,
+      "unit": "fraction per percent"
+    },
+    {
+      "name": "percentage denominator",
+      "group": "constants",
+      "value": 100.0,
+      "unit": "percent"
+    },
+    {
+      "name": "boundary rounding guard low",
+      "group": "constants",
+      "value": 0.9999999,
+      "unit": "fraction"
+    },
+    {
+      "name": "boundary rounding guard high",
+      "group": "constants",
+      "value": 1e-07,
+      "unit": "fraction"
+    },
+    {
+      "name": "default base type",
+      "group": "bases",
+      "value": "Ellipse",
+      "unit": ""
+    },
+    {
+      "name": "default ellipse width",
+      "group": "bases",
+      "value": 100.0,
+      "unit": "pt"
+    },
+    {
+      "name": "default ellipse height",
+      "group": "bases",
+      "value": 100.0,
+      "unit": "pt"
+    },
+    {
+      "name": "default base direction",
+      "group": "bases",
+      "value": "counterclockwise",
+      "unit": ""
+    },
+    {
+      "name": "ellipse point formula",
+      "group": "bases",
+      "value": "center + rotate(angle)*((width/2)*cos(phi),(height/2)*sin(phi)); phi uses eccentric-anomaly conversion of geometric arc degrees, not raw degrees",
+      "unit": ""
+    },
+    {
+      "name": "nonpositive ellipse or rectangle arc delta",
+      "group": "bases",
+      "value": "zero-length span; no negative-direction sweep",
+      "unit": ""
+    },
+    {
+      "name": "default line length",
+      "group": "bases",
+      "value": 100.0,
+      "unit": "pt"
+    },
+    {
+      "name": "line point formula",
+      "group": "bases",
+      "value": "linear interpolation from start to end; reverse swaps endpoints",
+      "unit": ""
+    },
+    {
+      "name": "default rectangle width",
+      "group": "bases",
+      "value": 100.0,
+      "unit": "pt"
+    },
+    {
+      "name": "default rectangle height",
+      "group": "bases",
+      "value": 100.0,
+      "unit": "pt"
+    },
+    {
+      "name": "rectangle corner parameter square",
+      "group": "bases",
+      "value": 0.125,
+      "unit": "turn"
+    },
+    {
+      "name": "rectangle parameterization",
+      "group": "bases",
+      "value": "side time allocated by center-angle proportions, then linear along each side",
+      "unit": ""
+    },
+    {
+      "name": "default spiral rotations",
+      "group": "bases",
+      "value": 1.0,
+      "unit": "turns"
+    },
+    {
+      "name": "default spiral start radius",
+      "group": "bases",
+      "value": 0.0,
+      "unit": "pt"
+    },
+    {
+      "name": "default spiral end radius",
+      "group": "bases",
+      "value": 100.0,
+      "unit": "pt"
+    },
+    {
+      "name": "spiral point formula",
+      "group": "bases",
+      "value": "r=r_start+(r_end-r_start)*u; phi=angle+direction*360*rotations*u",
+      "unit": ""
+    },
+    {
+      "name": "default regular element type",
+      "group": "motion",
+      "value": "Sine Wave",
+      "unit": ""
+    },
+    {
+      "name": "default motion frequency",
+      "group": "motion",
+      "value": 1.0,
+      "unit": "cycles per base traversal"
+    },
+    {
+      "name": "default motion amplitude",
+      "group": "motion",
+      "value": 1.0,
+      "unit": "pt"
+    },
+    {
+      "name": "default motion phase",
+      "group": "motion",
+      "value": 0.0,
+      "unit": "degrees"
+    },
+    {
+      "name": "default base offset",
+      "group": "motion",
+      "value": 0.0,
+      "unit": "pt"
+    },
+    {
+      "name": "default directional offset",
+      "group": "motion",
+      "value": 0.0,
+      "unit": "pt"
+    },
+    {
+      "name": "default directional angle",
+      "group": "motion",
+      "value": 0.0,
+      "unit": "degrees"
+    },
+    {
+      "name": "sine pencil",
+      "group": "motion",
+      "value": "x=0; y=A*sin(theta)",
+      "unit": ""
+    },
+    {
+      "name": "cycloid pencil",
+      "group": "motion",
+      "value": "x=S*cos(theta); y=A*sin(theta)",
+      "unit": ""
+    },
+    {
+      "name": "eight pencil",
+      "group": "motion",
+      "value": "x=-S*sin(2*theta); y=A*sin(theta)",
+      "unit": ""
+    },
+    {
+      "name": "saw pencil",
+      "group": "motion",
+      "value": "x=S*cos(2*theta); y=A*sin(theta)",
+      "unit": ""
+    },
+    {
+      "name": "brace pencil",
+      "group": "motion",
+      "value": "x=S*cos(2*theta); y=A*sin(3*theta)",
+      "unit": ""
+    },
+    {
+      "name": "spade pencil",
+      "group": "motion",
+      "value": "x=S*cos(theta); y=A*2/pi*asin(sin(theta))",
+      "unit": ""
+    },
+    {
+      "name": "wave angle",
+      "group": "motion",
+      "value": "theta=phase+2*pi*frequency*u",
+      "unit": ""
+    },
+    {
+      "name": "piecewise frequency fallback",
+      "group": "motion",
+      "value": "frequency 0 becomes 1; nonzero fractional frequencies are not clamped to 1",
+      "unit": ""
+    },
+    {
+      "name": "piecewise endpoint extrapolation",
+      "group": "motion",
+      "value": "star/polygon vertex evaluation uses surrounding vertex times even outside [0,1]",
+      "unit": ""
+    },
+    {
+      "name": "frequency modulation",
+      "group": "effects",
+      "value": "theta += (modulation_amount/modulation_frequency)*sin(modulation_frequency*(2*pi*u-modulation_phase)); active when both are nonzero",
+      "unit": ""
+    },
+    {
+      "name": "symmetry frequency",
+      "group": "effects",
+      "value": "segment length L=2*pi/frequency; alternate forward and reversed construction-time segments with 1e-7 segment-index tolerance; any nonzero frequency, including negative, is active",
+      "unit": ""
+    },
+    {
+      "name": "rhythm effect eligible curves",
+      "group": "effects",
+      "value": "smooth wave, coils, figure eight, saw, brace loops, and petals only; blend, polygon, zigzag star, notched steps, offset, and spade/petal-like polygon forms are excluded",
+      "unit": ""
+    },
+    {
+      "name": "direction element behavior",
+      "group": "direction",
+      "value": "rotation comes from direction path at same construction time; position remains on parent path",
+      "unit": ""
+    },
+    {
+      "name": "default content element type",
+      "group": "fill",
+      "value": "Sine Wave",
+      "unit": ""
+    },
+    {
+      "name": "default content frequency",
+      "group": "fill",
+      "value": 1.0,
+      "unit": "cycles per base traversal"
+    },
+    {
+      "name": "content construction",
+      "group": "fill",
+      "value": "middle plus half the adjusted first-to-second interval times normalized cross wave",
+      "unit": ""
+    },
+    {
+      "name": "blend ratio formula",
+      "group": "fill",
+      "value": "point=first+(second-first)*ratio/100; no wave-frame displacement and no engine clamp",
+      "unit": ""
+    },
+    {
+      "name": "implemented fill offset",
+      "group": "fill",
+      "value": "percentage interpolation toward the opposite edge; unclamped in the engine",
+      "unit": ""
+    },
+    {
+      "name": "two ancestor fill position",
+      "group": "fill",
+      "value": "M+H*y+unitTangent(M)*(sideSize*x)+leftNormal(unitTangent(M))*y",
+      "unit": ""
+    },
+    {
+      "name": "zigzag fill vertices",
+      "group": "fill",
+      "value": "90 degree phase shift; even vertex -1, odd vertex +1; screen-space linear interpolation",
+      "unit": ""
+    },
+    {
+      "name": "tooth fill waveform",
+      "group": "fill",
+      "value": "zero frequency first falls back to 1; sign is parity of floor((phase+2*pi*frequency*u)/pi), equivalently the doubled tooth index",
+      "unit": ""
+    },
+    {
+      "name": "repeat step zero",
+      "group": "repeat",
+      "value": "unmodified path",
+      "unit": ""
+    },
+    {
+      "name": "repeat number meaning",
+      "group": "repeat",
+      "value": "Number of Steps includes the unmodified path",
+      "unit": ""
+    },
+    {
+      "name": "simple motion repeat steps",
+      "group": "repeat",
+      "value": "smooth wave, zigzag star and notched steps expose frequency, phase, height scale, x/y translation and direction-angle steps",
+      "unit": ""
+    },
+    {
+      "name": "wide motion repeat steps",
+      "group": "repeat",
+      "value": "coils, figure eight, saw, brace loops and petals add side width scale to the simple motion repeat steps",
+      "unit": ""
+    },
+    {
+      "name": "polygon and offset repeat steps",
+      "group": "repeat",
+      "value": "polygon exposes frequency, phase and x/y translation; offset exposes x/y translation only",
+      "unit": ""
+    },
+    {
+      "name": "simple fill repeat steps",
+      "group": "repeat",
+      "value": "smooth weave, polygon, zigzag and notched fills expose frequency, phase and the two base-offset steps",
+      "unit": ""
+    },
+    {
+      "name": "wide fill repeat steps",
+      "group": "repeat",
+      "value": "coils, figure eight, saw, brace loops and petals fills add side width scale to frequency, phase and base-offset repeat steps",
+      "unit": ""
+    },
+    {
+      "name": "blend fill repeat steps",
+      "group": "repeat",
+      "value": "blend exposes ratio and the two base-offset steps",
+      "unit": ""
+    },
+    {
+      "name": "guide repeat panes",
+      "group": "repeat",
+      "value": "line exposes endpoint or center/rotation/length steps by definition mode; circle, square and path expose size, rotation, center and time/arc-window steps; spiral exposes turns, radius controls, rotation and center; spline exposes endpoint-coordinate steps",
+      "unit": ""
+    },
+    {
+      "name": "implemented repeat increment type",
+      "group": "repeat",
+      "value": "constant cumulative increment: delta=step independent of copy index, applied cumulatively copy by copy; for unclamped fields this equals base+copy_index*step, while clamped fields restart from zero after clamping",
+      "unit": ""
+    },
+    {
+      "name": "implemented movement repeat translation fields",
+      "group": "repeat",
+      "value": "independent across/along local translation steps; direction-angle step hidden for polygon and offset, exposed for waveform families",
+      "unit": ""
+    },
+    {
+      "name": "implemented fill repeat edge fields",
+      "group": "repeat",
+      "value": "independent first/second edge percentage steps, unclamped in the engine",
+      "unit": "percent per copy"
+    },
+    {
+      "name": "implemented rhythm repeat fields",
+      "group": "repeat",
+      "value": "symmetry frequency/phase and FM amount/frequency/phase steps for rhythm-effect-eligible waveforms; the two frequency-like fields use the conditional cumulative nonnegative clamp",
+      "unit": ""
+    },
+    {
+      "name": "frequency negative repeat clamp",
+      "group": "repeat",
+      "value": "negative frequency becomes 0 only when a nonzero repeat frequency modification produced it",
+      "unit": "cycles"
+    },
+    {
+      "name": "ratio negative repeat clamp",
+      "group": "repeat",
+      "value": "negative ratio becomes 0 only when a nonzero repeat ratio modification produced it",
+      "unit": "percent"
+    },
+    {
+      "name": "object scale repeat semantics",
+      "group": "repeat",
+      "value": "object scale is an additive percent field: factor=(100+scaleStepPercent*copy)/100, never compounded; negative/zero factors are not clamped",
+      "unit": ""
+    },
+    {
+      "name": "object affine order",
+      "group": "repeat",
+      "value": "positions are de-centered, scaled, skewed, rotated, shifted, then re-centered; derivative vectors are scaled, skewed, and rotated only",
+      "unit": ""
+    },
+    {
+      "name": "repeat transform pivot",
+      "group": "repeat",
+      "value": "with default center mode, the affine pivot is the parent's recursively transformed base center; Orngraver propagates that center through repeated parent copies",
+      "unit": ""
+    },
+    {
+      "name": "construction time reparameterized by arc length",
+      "group": "timing",
+      "value": false,
+      "unit": ""
+    },
+    {
+      "name": "orngraver sampling",
+      "group": "sampling",
+      "value": "deterministic dense frequency-scaled sampling",
+      "unit": ""
+    }
+  ]
+}

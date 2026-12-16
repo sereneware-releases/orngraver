@@ -1,0 +1,20 @@
+[package]
+name = "orngraver"
+version = "0.1.0"
+edition = "2021"
+description = "A node-based desktop studio for designing guilloche patterns"
+license = "MIT"
+readme = "README.md"
+keywords = ["guilloche", "vector", "graphics", "egui", "design"]
+categories = ["graphics", "gui"]
+
+[dependencies]
+eframe = "=0.32.3"
+egui = "=0.32.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+image = "=0.25.8"
+rfd = "=0.15.4"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = "=0.30.12"
